@@ -5,12 +5,6 @@ It includes a static frontend (`index.html`, `style.css`, `script.js`) and optio
 
 ---
 
-## 🚀 Demo Link
-
-🔗 **Live Demo:** https://issac-moses-note-summerizer.netlify.app/
-
----
-
 ## 📚 Table of Contents
 
 - [About](#about)  
@@ -71,29 +65,7 @@ You can use, modify, and expand this to create:
  - ├── frenzy.svg
  - └── videos/ (optional)
 
-
 ---
-
-## 🔧 Installation
-
-### 1️⃣ Clone the Repository
-
-
-```bash
-git clone https://github.com/Issac-Moses/-Note-Summerizer-Template.git
-cd -Note-Summerizer-Template
-```
-2️⃣ (Optional) Create a Python Virtual Environment
-```bash
-  
-python3 -m venv venv
-source venv/bin/activate    # macOS / Linux
-venv\Scripts\activate       # Windows
-```
-3️⃣ Install Requirements (if needed)
-```bash
-pip install -r requirements.txt
-```
 
 # ▶️ Run / Usage
 
@@ -168,9 +140,3 @@ You can upgrade this template by adding:
 This project currently has no license. If you want others to reuse your code freely, add an MIT license.
 
 ---
-
-## 🏆 Credits
-
-**Developed by Issac Moses**
-
-This template is created for beginners who want to learn and build a Note / Task Manager project.
